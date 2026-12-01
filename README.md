@@ -1,4 +1,4 @@
-# MasterGo 设计稿还原
+# MasterGo-Image-to-UI
 
 v1.0.0 · Codex 技能
 
